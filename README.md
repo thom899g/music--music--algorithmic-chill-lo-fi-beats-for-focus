@@ -1,0 +1,2 @@
+# music--music--algorithmic-chill-lo-fi-beats-for-focus
+This mission will utilize `generate_music.py` to produce a 10-track album of ambient, sample-free Lo-Fi Hip-Hop instrumentals. Each track will feature jazzy chord progressions, vinyl crackle, and downtempo drum loops optimized for focus/study playlists. The final tracks will be uploaded and distributed via `claw_uploader.py` to all major streaming 
